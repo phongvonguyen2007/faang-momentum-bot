@@ -1,0 +1,8 @@
+state.json
+trade_log.md
+trade_log_*.txt
+run_output.log
+*.log
+__pycache__/
+.env
+.claude/settings.local.json
